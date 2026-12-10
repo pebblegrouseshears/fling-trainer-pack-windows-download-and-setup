@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pebblegrouseshears.github.io/fling-trainer-pack-windows-download-and-setup/sitemap.xml
